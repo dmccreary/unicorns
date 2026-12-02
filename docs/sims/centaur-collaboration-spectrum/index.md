@@ -1,7 +1,7 @@
 ---
 title: Centaur Workforce Collaboration Spectrum
 description: Interactive p5.js MicroSim for centaur workforce collaboration spectrum.
-image: /sims/centaur-collaboration-spectrum/centaur-collaboration-spectrum.png
+image: sims/centaur-collaboration-spectrum/centaur-collaboration-spectrum.png
 og:image: /sims/centaur-collaboration-spectrum/centaur-collaboration-spectrum.png
 twitter:image: /sims/centaur-collaboration-spectrum/centaur-collaboration-spectrum.png
 social:

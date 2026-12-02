@@ -1,7 +1,7 @@
 ---
 title: Blockchain Application Vaporware Classifier
 description: Interactive p5.js MicroSim for blockchain application vaporware classifier.
-image: /sims/blockchain-vaporware-classifier/blockchain-vaporware-classifier.png
+image: sims/blockchain-vaporware-classifier/blockchain-vaporware-classifier.png
 og:image: /sims/blockchain-vaporware-classifier/blockchain-vaporware-classifier.png
 twitter:image: /sims/blockchain-vaporware-classifier/blockchain-vaporware-classifier.png
 social:

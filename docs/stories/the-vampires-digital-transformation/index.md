@@ -1,7 +1,7 @@
 ---
 title: The Vampire's Digital Transformation - Sucking the Life Out
 description: Count Dracula's 562-year-old company hires a fairy consultant for digital transformation. Agile gets a 6-month approval process. Cloud means a higher shelf. Nothing changes. The press release is excellent.
-image: /stories/the-vampires-digital-transformation/cover.png
+image: stories/the-vampires-digital-transformation/cover.png
 og:image: /stories/the-vampires-digital-transformation/cover.png
 twitter:image: /stories/the-vampires-digital-transformation/cover.png
 social:

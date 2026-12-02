@@ -1,7 +1,7 @@
 ---
 title: Mythical Beast Allegory Network
 description: Interactive vis-network MicroSim for mythical beast allegory network.
-image: /sims/beast-allegory-network/beast-allegory-network.png
+image: sims/beast-allegory-network/beast-allegory-network.png
 og:image: /sims/beast-allegory-network/beast-allegory-network.png
 twitter:image: /sims/beast-allegory-network/beast-allegory-network.png
 social:

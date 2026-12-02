@@ -1,7 +1,7 @@
 ---
 title: Ancient Unicorn Civilizations Map
 description: Interactive Leaflet MicroSim for ancient unicorn civilizations map.
-image: /sims/ancient-unicorn-map/ancient-unicorn-map.png
+image: sims/ancient-unicorn-map/ancient-unicorn-map.png
 og:image: /sims/ancient-unicorn-map/ancient-unicorn-map.png
 twitter:image: /sims/ancient-unicorn-map/ancient-unicorn-map.png
 social:

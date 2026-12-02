@@ -1,7 +1,7 @@
 ---
 title: Dragon Layoffs - Your Role Has Been Reimagined
 description: A corporate dragon in an HR lanyard must inform a medieval village that their positions have been automated. The euphemisms are real. The dragon is sorry.
-image: /stories/dragon-layoffs/cover.png
+image: stories/dragon-layoffs/cover.png
 og:image: /stories/dragon-layoffs/cover.png
 twitter:image: /stories/dragon-layoffs/cover.png
 social:

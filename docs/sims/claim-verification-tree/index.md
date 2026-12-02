@@ -1,7 +1,7 @@
 ---
 title: Claim Verification Decision Tree
 description: Interactive p5.js MicroSim for claim verification decision tree.
-image: /sims/claim-verification-tree/claim-verification-tree.png
+image: sims/claim-verification-tree/claim-verification-tree.png
 og:image: /sims/claim-verification-tree/claim-verification-tree.png
 twitter:image: /sims/claim-verification-tree/claim-verification-tree.png
 social:

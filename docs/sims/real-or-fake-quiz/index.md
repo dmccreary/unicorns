@@ -1,7 +1,7 @@
 ---
 title: Real or Fake Interactive Quiz
 description: Interactive p5.js MicroSim for real or fake interactive quiz.
-image: /sims/real-or-fake-quiz/real-or-fake-quiz.png
+image: sims/real-or-fake-quiz/real-or-fake-quiz.png
 og:image: /sims/real-or-fake-quiz/real-or-fake-quiz.png
 twitter:image: /sims/real-or-fake-quiz/real-or-fake-quiz.png
 social:

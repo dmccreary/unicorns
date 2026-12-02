@@ -1,7 +1,7 @@
 ---
 title: Hype Cycle Journey Interactive Timeline
 description: Interactive p5.js MicroSim for hype cycle journey interactive timeline.
-image: /sims/hype-cycle-journey/hype-cycle-journey.png
+image: sims/hype-cycle-journey/hype-cycle-journey.png
 og:image: /sims/hype-cycle-journey/hype-cycle-journey.png
 twitter:image: /sims/hype-cycle-journey/hype-cycle-journey.png
 social:

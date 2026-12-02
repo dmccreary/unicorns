@@ -1,7 +1,7 @@
 ---
 title: The Werewolf's Work-Life Balance
 description: A werewolf navigates hybrid work with a reinforced cubicle, a moon-phase Outlook calendar, and a Slack status reading "Currently Lycanthropic." The performance review notes excellent adaptability but flags inconsistent personal brand.
-image: /stories/the-werewolfs-work-life-balance/cover.png
+image: stories/the-werewolfs-work-life-balance/cover.png
 og:image: /stories/the-werewolfs-work-life-balance/cover.png
 twitter:image: /stories/the-werewolfs-work-life-balance/cover.png
 social:

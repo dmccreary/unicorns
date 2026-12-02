@@ -1,7 +1,7 @@
 ---
 title: Unicorn Population Dynamics Simulator
 description: Interactive p5.js MicroSim for unicorn population dynamics simulator.
-image: /sims/unicorn-population-dynamics/unicorn-population-dynamics.png
+image: sims/unicorn-population-dynamics/unicorn-population-dynamics.png
 og:image: /sims/unicorn-population-dynamics/unicorn-population-dynamics.png
 twitter:image: /sims/unicorn-population-dynamics/unicorn-population-dynamics.png
 social:

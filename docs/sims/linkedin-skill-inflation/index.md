@@ -1,7 +1,7 @@
 ---
 title: LinkedIn Skill Inflation Tracker
 description: Interactive Chart.js MicroSim for linkedin skill inflation tracker.
-image: /sims/linkedin-skill-inflation/linkedin-skill-inflation.png
+image: sims/linkedin-skill-inflation/linkedin-skill-inflation.png
 og:image: /sims/linkedin-skill-inflation/linkedin-skill-inflation.png
 twitter:image: /sims/linkedin-skill-inflation/linkedin-skill-inflation.png
 social:

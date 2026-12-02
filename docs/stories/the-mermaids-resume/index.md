@@ -1,7 +1,7 @@
 ---
 title: The Mermaid's Resume - Sinking in the AI Job Market
 description: A mermaid rewrites her resume with AI buzzwords she technically possesses. Deep learning, natural language processing, neural networks. The interviewer is a kraken who also lied.
-image: /stories/the-mermaids-resume/cover.png
+image: stories/the-mermaids-resume/cover.png
 og:image: /stories/the-mermaids-resume/cover.png
 twitter:image: /stories/the-mermaids-resume/cover.png
 social:

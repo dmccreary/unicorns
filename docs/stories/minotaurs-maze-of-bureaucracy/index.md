@@ -1,7 +1,7 @@
 ---
 title: Minotaur's Maze of Bureaucracy - Form 27-B Will Be Your Tomb
 description: A minotaur navigates a labyrinth of approval forms, compliance audits, and quarterly committees to implement AI. At the center, another minotaur has been waiting since 2019.
-image: /stories/minotaurs-maze-of-bureaucracy/cover.png
+image: stories/minotaurs-maze-of-bureaucracy/cover.png
 og:image: /stories/minotaurs-maze-of-bureaucracy/cover.png
 twitter:image: /stories/minotaurs-maze-of-bureaucracy/cover.png
 social:

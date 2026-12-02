@@ -1,7 +1,7 @@
 ---
 title: Beast Classification Framework
 description: Interactive p5.js MicroSim for beast classification framework.
-image: /sims/beast-classification-framework/beast-classification-framework.png
+image: sims/beast-classification-framework/beast-classification-framework.png
 og:image: /sims/beast-classification-framework/beast-classification-framework.png
 twitter:image: /sims/beast-classification-framework/beast-classification-framework.png
 social:

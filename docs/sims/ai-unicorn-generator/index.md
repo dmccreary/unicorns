@@ -1,7 +1,7 @@
 ---
 title: AI Unicorn Feature Generator
 description: Interactive p5.js MicroSim for ai unicorn feature generator.
-image: /sims/ai-unicorn-generator/ai-unicorn-generator.png
+image: sims/ai-unicorn-generator/ai-unicorn-generator.png
 og:image: /sims/ai-unicorn-generator/ai-unicorn-generator.png
 twitter:image: /sims/ai-unicorn-generator/ai-unicorn-generator.png
 social:

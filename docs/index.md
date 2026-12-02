@@ -1,9 +1,11 @@
 ---
 title: Unicorns and Other Mythical Beasts
 description: An interactive intelligent textbook about unicorns, mythical beasts, and the technologies that will improve them. A satirical exploration of AI hype, education resistance, and technology fantasies.
-image: /img/cover.png
+image: img/cover.png
 og:image: /img/cover.png
 twitter:image: /img/cover.png
+social:
+  cards: false
 hide:
   - toc
 ---

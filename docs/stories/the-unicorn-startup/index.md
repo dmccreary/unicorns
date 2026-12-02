@@ -1,7 +1,7 @@
 ---
 title: The Unicorn Startup - A $12 Billion Valuation
 description: A literal unicorn pitches venture capitalists on its product — magic. They fund it immediately. The IPO is spectacular. The product may not exist.
-image: /stories/the-unicorn-startup/cover.png
+image: stories/the-unicorn-startup/cover.png
 og:image: /stories/the-unicorn-startup/cover.png
 twitter:image: /stories/the-unicorn-startup/cover.png
 social:

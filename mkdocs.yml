@@ -124,6 +124,7 @@ nav:
 
   - Mini Graphic Novel Stories:
     - Overview: stories/index.md
+    - Story Ideas: stories/story-ideas.md
     - Deer in the Headlights: stories/deer-in-the-headlights/index.md
     - The Ostrich Principal: stories/the-ostrich-principal/index.md
     - Dragon Layoffs: stories/dragon-layoffs/index.md
@@ -156,8 +157,9 @@ nav:
     - Diagram Table: learning-graph/diagram-table.md
     - Diagram Details: learning-graph/diagram-details.md
     - Linked In Announcement: learning-graph/linkedin-announcement.md
+    - Facebook Announcement: learning-graph/facebook-announcement.md
     - Mascot Test: learning-graph/mascot-test.md
-  
+
   - Sample Prompts:
     - List of Prompts: prompts/index.md
     - Seed Prompt: prompts/01-seed-promot.md
@@ -166,10 +168,11 @@ nav:
     - Metaverse Omission: prompts/06-the-metaverse-omission.md
     - Cover Image: prompts/07-cover-image.md
     - Beast Prompts: prompts/09-beast-prompts.md
+    - MicroSim Index Pages: prompts/11-microsim-index-pages.md
 
-  
-  
-  
+
+
+
   - FAQ: faq.md
   - Glossary: glossary.md
   - Teachers Guide: teachers-guide/index.md
@@ -179,6 +182,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   palette:
     primary: 'purple'
     accent: 'pink'
@@ -199,7 +204,6 @@ theme:
 plugins:
   - search
   - social
-  - social_override
   - glightbox:
       touchNavigation: true
       loop: false
@@ -211,6 +215,9 @@ plugins:
       draggable: true
       auto_caption: false
       caption_position: bottom
+
+hooks:
+  - hooks/mkdocs_serve_warning.py
 
 markdown_extensions:
   - md_in_html
@@ -232,12 +239,11 @@ extra_css:
 extra_javascript:
   - js/extra.js
 
-watch:
-  - docs
-  - mkdocs.yml
-
 exclude_docs: |
   img/mascot/README.md
+  sims/TODO/**
+  **/*.py
+  **/*TODO*.md
 
 copyright: Copyright &copy; 2026 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
 

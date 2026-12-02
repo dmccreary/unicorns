@@ -1,7 +1,7 @@
 ---
 title: The Siren's Customer Service Line - Your Chat Is Important to Us
 description: A shipping company replaces customer service with siren avatar chatbots. Every option sounds enchanting but leads to rocks. The customer never reaches a human. Rate your doom 1-5 stars.
-image: /stories/the-sirens-customer-service-line/cover.png
+image: stories/the-sirens-customer-service-line/cover.png
 og:image: /stories/the-sirens-customer-service-line/cover.png
 twitter:image: /stories/the-sirens-customer-service-line/cover.png
 social:

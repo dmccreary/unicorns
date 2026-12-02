@@ -1,7 +1,7 @@
 ---
 title: Beast Classification MicroSim
 description: Interactive p5.js MicroSim for beast classification microsim.
-image: /sims/beast-classifier/beast-classifier.png
+image: sims/beast-classifier/beast-classifier.png
 og:image: /sims/beast-classifier/beast-classifier.png
 twitter:image: /sims/beast-classifier/beast-classifier.png
 social:

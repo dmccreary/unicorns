@@ -1,7 +1,7 @@
 ---
 title: Unicorn Symbolism Timeline
 description: Interactive vis-timeline MicroSim for unicorn symbolism timeline.
-image: /sims/unicorn-symbolism-timeline/unicorn-symbolism-timeline.png
+image: sims/unicorn-symbolism-timeline/unicorn-symbolism-timeline.png
 og:image: /sims/unicorn-symbolism-timeline/unicorn-symbolism-timeline.png
 twitter:image: /sims/unicorn-symbolism-timeline/unicorn-symbolism-timeline.png
 social:

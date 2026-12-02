@@ -1,7 +1,7 @@
 ---
 title: Griffin IT Support - Have You Tried Turning Off the Trebuchet
 description: A griffin IT director tries to modernize a medieval kingdom whose firewall is literally on fire. The cloud rains on the servers. The kingdom falls to a chatbot.
-image: /stories/griffin-it-support/cover.png
+image: stories/griffin-it-support/cover.png
 og:image: /stories/griffin-it-support/cover.png
 twitter:image: /stories/griffin-it-support/cover.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Moving the Goalposts Timeline
 description: Interactive vis-timeline MicroSim for moving the goalposts timeline.
-image: /sims/moving-goalposts-timeline/moving-goalposts-timeline.png
+image: sims/moving-goalposts-timeline/moving-goalposts-timeline.png
 og:image: /sims/moving-goalposts-timeline/moving-goalposts-timeline.png
 twitter:image: /sims/moving-goalposts-timeline/moving-goalposts-timeline.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Five Years Away Timeline
 description: Interactive vis-timeline MicroSim for five years away timeline.
-image: /sims/five-years-away/five-years-away.png
+image: sims/five-years-away/five-years-away.png
 og:image: /sims/five-years-away/five-years-away.png
 twitter:image: /sims/five-years-away/five-years-away.png
 social:

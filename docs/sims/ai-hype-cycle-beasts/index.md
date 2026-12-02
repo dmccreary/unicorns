@@ -1,7 +1,7 @@
 ---
 title: AI Hype Cycle with Mythical Beasts
 description: Interactive p5.js MicroSim for ai hype cycle with mythical beasts.
-image: /sims/ai-hype-cycle-beasts/ai-hype-cycle-beasts.png
+image: sims/ai-hype-cycle-beasts/ai-hype-cycle-beasts.png
 og:image: /sims/ai-hype-cycle-beasts/ai-hype-cycle-beasts.png
 twitter:image: /sims/ai-hype-cycle-beasts/ai-hype-cycle-beasts.png
 social:

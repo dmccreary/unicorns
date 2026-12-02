@@ -1,7 +1,7 @@
 ---
 title: Adaptive Learning Feedback Loop
 description: Interactive p5.js MicroSim for adaptive learning feedback loop.
-image: /sims/adaptive-learning-loop/adaptive-learning-loop.png
+image: sims/adaptive-learning-loop/adaptive-learning-loop.png
 og:image: /sims/adaptive-learning-loop/adaptive-learning-loop.png
 twitter:image: /sims/adaptive-learning-loop/adaptive-learning-loop.png
 social:

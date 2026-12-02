@@ -1,7 +1,7 @@
 ---
 title: The Fairy Godmother's Prompt Engineering
 description: A fairy godmother upgrades from magic wands to large language models. Cinderella needs a dress. Six hours of prompt refinement later, the gown is technically blue, the slippers are unwearable, and the carriage is still a pumpkin.
-image: /stories/the-fairy-godmothers-prompt-engineering/cover.png
+image: stories/the-fairy-godmothers-prompt-engineering/cover.png
 og:image: /stories/the-fairy-godmothers-prompt-engineering/cover.png
 twitter:image: /stories/the-fairy-godmothers-prompt-engineering/cover.png
 social:

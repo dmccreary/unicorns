@@ -1,7 +1,7 @@
 ---
 title: The Golem's Sprint Retrospective - The Ceremony Is the Product
 description: A golem scrum master follows Agile perfectly. Sticky notes are written. Boards are photographed. Nothing changes. Fourteen months, zero shipped features. The ceremony continues.
-image: /stories/the-golems-sprint-retrospective/cover.png
+image: stories/the-golems-sprint-retrospective/cover.png
 og:image: /stories/the-golems-sprint-retrospective/cover.png
 twitter:image: /stories/the-golems-sprint-retrospective/cover.png
 social:

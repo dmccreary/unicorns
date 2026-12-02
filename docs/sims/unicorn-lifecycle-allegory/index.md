@@ -1,7 +1,7 @@
 ---
 title: Unicorn Startup Lifecycle Allegory
 description: Interactive p5.js MicroSim for unicorn startup lifecycle allegory.
-image: /sims/unicorn-lifecycle-allegory/unicorn-lifecycle-allegory.png
+image: sims/unicorn-lifecycle-allegory/unicorn-lifecycle-allegory.png
 og:image: /sims/unicorn-lifecycle-allegory/unicorn-lifecycle-allegory.png
 twitter:image: /sims/unicorn-lifecycle-allegory/unicorn-lifecycle-allegory.png
 social:

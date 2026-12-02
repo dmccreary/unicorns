@@ -1,7 +1,7 @@
 ---
 title: The Kraken Influencer - Are the Tentacles Even Real
 description: A kraken becomes a tech influencer from the ocean floor. Controversy erupts when no one can tell if it's real or AI-generated. Its follower count doubles. Authenticity is irrelevant.
-image: /stories/the-kraken-influencer/cover.png
+image: stories/the-kraken-influencer/cover.png
 og:image: /stories/the-kraken-influencer/cover.png
 twitter:image: /stories/the-kraken-influencer/cover.png
 social:

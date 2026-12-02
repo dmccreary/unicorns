@@ -1,7 +1,7 @@
 ---
 title: How a Large Language Model Works
 description: Interactive p5.js MicroSim for how a large language model works.
-image: /sims/llm-how-it-works/llm-how-it-works.png
+image: sims/llm-how-it-works/llm-how-it-works.png
 og:image: /sims/llm-how-it-works/llm-how-it-works.png
 twitter:image: /sims/llm-how-it-works/llm-how-it-works.png
 social:

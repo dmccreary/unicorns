@@ -1,7 +1,7 @@
 ---
 title: The Ostrich Principal - A Head in the Sand
 description: Principal Sandra Ostrich bans AI from her school while students build one in the classroom next door. Her anti-AI memo was written by ChatGPT.
-image: /stories/the-ostrich-principal/cover.png
+image: stories/the-ostrich-principal/cover.png
 og:image: /stories/the-ostrich-principal/cover.png
 twitter:image: /stories/the-ostrich-principal/cover.png
 social:

@@ -3,6 +3,8 @@ title: Graphic Novels
 description: Satirical graphic novels using mythical beasts as allegories for modern technology disruption, workplace dynamics, and institutional denial.
 image: stories/stories-cover.png
 og:image: stories/stories-cover.png
+social:
+  cards: false
 ---
 
 # Graphic Novels

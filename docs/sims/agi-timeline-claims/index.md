@@ -1,7 +1,7 @@
 ---
 title: AGI Timeline Claims History
 description: Interactive vis-timeline MicroSim for agi timeline claims history.
-image: /sims/agi-timeline-claims/agi-timeline-claims.png
+image: sims/agi-timeline-claims/agi-timeline-claims.png
 og:image: /sims/agi-timeline-claims/agi-timeline-claims.png
 twitter:image: /sims/agi-timeline-claims/agi-timeline-claims.png
 social:

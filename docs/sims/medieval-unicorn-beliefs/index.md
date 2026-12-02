@@ -1,7 +1,7 @@
 ---
 title: Medieval Unicorn Belief System
 description: Interactive vis-network MicroSim for medieval unicorn belief system.
-image: /sims/medieval-unicorn-beliefs/medieval-unicorn-beliefs.png
+image: sims/medieval-unicorn-beliefs/medieval-unicorn-beliefs.png
 og:image: /sims/medieval-unicorn-beliefs/medieval-unicorn-beliefs.png
 twitter:image: /sims/medieval-unicorn-beliefs/medieval-unicorn-beliefs.png
 social:

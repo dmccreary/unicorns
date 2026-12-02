@@ -1,7 +1,7 @@
 ---
 title: The Great Mythical Venn Diagram
 description: Interactive p5.js MicroSim for the great mythical venn diagram.
-image: /sims/great-mythical-venn/great-mythical-venn.png
+image: sims/great-mythical-venn/great-mythical-venn.png
 og:image: /sims/great-mythical-venn/great-mythical-venn.png
 twitter:image: /sims/great-mythical-venn/great-mythical-venn.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Unicorn Valuation Growth Chart
 description: Interactive Chart.js MicroSim for unicorn valuation growth chart.
-image: /sims/unicorn-valuation-growth/unicorn-valuation-growth.png
+image: sims/unicorn-valuation-growth/unicorn-valuation-growth.png
 og:image: /sims/unicorn-valuation-growth/unicorn-valuation-growth.png
 twitter:image: /sims/unicorn-valuation-growth/unicorn-valuation-growth.png
 social:

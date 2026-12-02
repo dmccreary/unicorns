@@ -1,7 +1,7 @@
 ---
 title: Media Literacy Evaluation Framework
 description: Interactive p5.js MicroSim for media literacy evaluation framework.
-image: /sims/media-literacy-framework/media-literacy-framework.png
+image: sims/media-literacy-framework/media-literacy-framework.png
 og:image: /sims/media-literacy-framework/media-literacy-framework.png
 twitter:image: /sims/media-literacy-framework/media-literacy-framework.png
 social:

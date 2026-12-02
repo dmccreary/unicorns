@@ -1,7 +1,7 @@
 ---
 title: Metaverse Hype Cycle History
 description: Interactive Chart.js MicroSim for metaverse hype cycle history.
-image: /sims/metaverse-hype-cycles/metaverse-hype-cycles.png
+image: sims/metaverse-hype-cycles/metaverse-hype-cycles.png
 og:image: /sims/metaverse-hype-cycles/metaverse-hype-cycles.png
 twitter:image: /sims/metaverse-hype-cycles/metaverse-hype-cycles.png
 social:

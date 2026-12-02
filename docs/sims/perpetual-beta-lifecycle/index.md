@@ -1,7 +1,7 @@
 ---
 title: Perpetual Beta Product Lifecycle
 description: Interactive Chart.js MicroSim for perpetual beta product lifecycle.
-image: /sims/perpetual-beta-lifecycle/perpetual-beta-lifecycle.png
+image: sims/perpetual-beta-lifecycle/perpetual-beta-lifecycle.png
 og:image: /sims/perpetual-beta-lifecycle/perpetual-beta-lifecycle.png
 twitter:image: /sims/perpetual-beta-lifecycle/perpetual-beta-lifecycle.png
 social:

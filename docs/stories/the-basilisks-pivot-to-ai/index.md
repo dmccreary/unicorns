@@ -1,7 +1,7 @@
 ---
 title: The Basilisk's Pivot to AI — PetrifyAI
 description: A basilisk rebrands its petrification gaze as "AI-Powered Stone Solutions," raises $47M in Series B, and speaks at TechCrunch Disrupt. The product is unchanged. So are the victims.
-image: /stories/the-basilisks-pivot-to-ai/cover.png
+image: stories/the-basilisks-pivot-to-ai/cover.png
 og:image: /stories/the-basilisks-pivot-to-ai/cover.png
 twitter:image: /stories/the-basilisks-pivot-to-ai/cover.png
 social:

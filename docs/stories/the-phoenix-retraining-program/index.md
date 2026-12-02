@@ -1,7 +1,7 @@
 ---
 title: The Phoenix Retraining Program - Learning to Code at 3000
 description: A phoenix enrolls in a coding bootcamp after learning that rising from ashes has been automated by CI/CD. JavaScript is harder than self-immolation.
-image: /stories/the-phoenix-retraining-program/cover.png
+image: stories/the-phoenix-retraining-program/cover.png
 og:image: /stories/the-phoenix-retraining-program/cover.png
 twitter:image: /stories/the-phoenix-retraining-program/cover.png
 social:

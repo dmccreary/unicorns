@@ -1,7 +1,7 @@
 ---
 title: Education Technology Adoption Lag
 description: Interactive Chart.js MicroSim for education technology adoption lag.
-image: /sims/ed-tech-adoption-lag/ed-tech-adoption-lag.png
+image: sims/ed-tech-adoption-lag/ed-tech-adoption-lag.png
 og:image: /sims/ed-tech-adoption-lag/ed-tech-adoption-lag.png
 twitter:image: /sims/ed-tech-adoption-lag/ed-tech-adoption-lag.png
 social:

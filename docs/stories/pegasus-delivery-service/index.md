@@ -1,7 +1,7 @@
 ---
 title: Pegasus Delivery Service - Disrupted from Above
 description: Pegasus Express was the premier aerial delivery service for centuries. Then the drones arrived. They're ugly, soulless, and 94% cheaper. The oat budget alone was $2.3 million.
-image: /stories/pegasus-delivery-service/cover.png
+image: stories/pegasus-delivery-service/cover.png
 og:image: /stories/pegasus-delivery-service/cover.png
 twitter:image: /stories/pegasus-delivery-service/cover.png
 social:

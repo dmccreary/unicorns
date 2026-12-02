@@ -1,7 +1,7 @@
 ---
 title: Modern Unicorn Economy Infographic
 description: Interactive Chart.js MicroSim for modern unicorn economy infographic.
-image: /sims/modern-unicorn-economy/modern-unicorn-economy.png
+image: sims/modern-unicorn-economy/modern-unicorn-economy.png
 og:image: /sims/modern-unicorn-economy/modern-unicorn-economy.png
 twitter:image: /sims/modern-unicorn-economy/modern-unicorn-economy.png
 social:

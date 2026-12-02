@@ -1,7 +1,7 @@
 ---
 title: Centaur Performance Review - Half Promoted, Half on a PIP
 description: A centaur's human half is placed on a Performance Improvement Plan while its horse half receives a promotion. It must now report to its own hindquarters. HR sees no issue.
-image: /stories/centaur-performance-review/cover.png
+image: stories/centaur-performance-review/cover.png
 og:image: /stories/centaur-performance-review/cover.png
 twitter:image: /stories/centaur-performance-review/cover.png
 social:

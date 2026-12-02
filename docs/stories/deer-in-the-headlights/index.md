@@ -1,7 +1,7 @@
 ---
 title: Deer in the Headlights - A Committee's Final Minutes
 description: A PhD deer forms a Blue Ribbon Panel to study the truck of AI progress barreling toward it. The committee meets. The truck does not slow down.
-image: /stories/deer-in-the-headlights/cover.png
+image: stories/deer-in-the-headlights/cover.png
 og:image: /stories/deer-in-the-headlights/cover.png
 twitter:image: /stories/deer-in-the-headlights/cover.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Anatomy of an AI Pitch Deck
 description: Interactive p5.js MicroSim for anatomy of an ai pitch deck.
-image: /sims/ai-pitch-deck-anatomy/ai-pitch-deck-anatomy.png
+image: sims/ai-pitch-deck-anatomy/ai-pitch-deck-anatomy.png
 og:image: /sims/ai-pitch-deck-anatomy/ai-pitch-deck-anatomy.png
 twitter:image: /sims/ai-pitch-deck-anatomy/ai-pitch-deck-anatomy.png
 social:

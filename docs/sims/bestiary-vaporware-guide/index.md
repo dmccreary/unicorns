@@ -1,7 +1,7 @@
 ---
 title: Bestiary of Vaporware Interactive Field Guide
 description: Interactive p5.js MicroSim for bestiary of vaporware interactive field guide.
-image: /sims/bestiary-vaporware-guide/bestiary-vaporware-guide.png
+image: sims/bestiary-vaporware-guide/bestiary-vaporware-guide.png
 og:image: /sims/bestiary-vaporware-guide/bestiary-vaporware-guide.png
 twitter:image: /sims/bestiary-vaporware-guide/bestiary-vaporware-guide.png
 social:

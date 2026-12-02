@@ -1,7 +1,7 @@
 ---
 title: The Cyclops Data Analyst - Focused Vision, Blind Spots
 description: A cyclops data analyst finds exactly the pattern its boss wants in every dataset. Revenue down? Not if you squint. The company goes bankrupt. The final dashboard is a masterpiece.
-image: /stories/the-cyclops-data-analyst/cover.png
+image: stories/the-cyclops-data-analyst/cover.png
 og:image: /stories/the-cyclops-data-analyst/cover.png
 twitter:image: /stories/the-cyclops-data-analyst/cover.png
 social:

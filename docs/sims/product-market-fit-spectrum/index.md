@@ -1,7 +1,7 @@
 ---
 title: Product-Market Fit Spectrum
 description: Interactive p5.js MicroSim for product-market fit spectrum.
-image: /sims/product-market-fit-spectrum/product-market-fit-spectrum.png
+image: sims/product-market-fit-spectrum/product-market-fit-spectrum.png
 og:image: /sims/product-market-fit-spectrum/product-market-fit-spectrum.png
 twitter:image: /sims/product-market-fit-spectrum/product-market-fit-spectrum.png
 social:

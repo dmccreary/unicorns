@@ -1,7 +1,7 @@
 ---
 title: The Sphinx's Technical Interview - Riddle Me O(log n)
 description: A sphinx guards a tech company with riddles about burning binary trees. A centaur can't fit the chair. A phoenix burns the tree down. A hydra argues with itself. The goblin who brought snacks gets hired.
-image: /stories/the-sphinxs-technical-interview/cover.png
+image: stories/the-sphinxs-technical-interview/cover.png
 og:image: /stories/the-sphinxs-technical-interview/cover.png
 twitter:image: /stories/the-sphinxs-technical-interview/cover.png
 social:
