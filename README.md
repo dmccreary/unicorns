@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/unicorns/)
 [![GitHub](https://img.shields.io/badge/GitHub-dmccreary%2Funicorns-blue?logo=github)](https://github.com/dmccreary/unicorns)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
@@ -19,7 +20,7 @@ Visit the interactive textbook at: [https://dmccreary.github.io/unicorns/](https
 
 This is a rigorous, evidence-adjacent interactive intelligent textbook on unicorns, mythical beasts, and the AI technologies that will improve them. It is also — and this is entirely coincidental — a satirical exploration of AI hype, education's resistance to change, and the technology industry's gift for confusing press releases with products.
 
-Built using MkDocs with the Material theme, the textbook includes 19 chapters of deadpan academic prose, 33 interactive MicroSims (p5.js simulations), 4 graphic novel stories, quizzes aligned to Bloom's Taxonomy, and a learning graph of 140 concepts with dependency tracking. The format is indistinguishable from a real intelligent textbook, which is the joke.
+Built using MkDocs with the Material theme (it also builds with Zensical, the Rust-based successor to MkDocs from the same team), the textbook includes 19 chapters of deadpan academic prose, 33 interactive MicroSims (p5.js simulations), 4 graphic novel stories, quizzes aligned to Bloom's Taxonomy, and a learning graph of 140 concepts with dependency tracking. The format is indistinguishable from a real intelligent textbook, which is the joke.
 
 Designed for ages 14 and up. No prior experience with unicorns, dragons, or artificial intelligence is required. A functioning sense of humor is strongly recommended but cannot be provided by the institution.
 
@@ -54,6 +55,7 @@ This project uses MkDocs with the Material theme:
 pip install mkdocs
 pip install mkdocs-material
 pip install mkdocs-glightbox
+pip install zensical  # the Rust-based successor to MkDocs; also supported
 ```
 
 ### Build and Serve Locally
@@ -62,17 +64,16 @@ Serve locally for development (with live reload):
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open your browser to `http://localhost:8000/unicorns/`
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
-
-This builds the site and pushes it to the `gh-pages` branch.
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ### Using the Book
 
@@ -153,6 +154,7 @@ This project is built on the shoulders of giants in the open source community:
 
 - **[MkDocs](https://www.mkdocs.org/)** — Static site generator optimized for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** — Beautiful, responsive theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[p5.js](https://p5js.org/)** — Creative coding library from the Processing Foundation
 - **[vis-network](https://visjs.org/)** — Network visualization library for learning graphs
 - **[Chart.js](https://www.chartjs.org/)** — Flexible charting library
